@@ -1,0 +1,48 @@
+case base eps 0.01: reference uncertainty u 2.3e-05 T 3.0e-05 rho 2.1e-05  fluxes Txx:2.0e-04 Txy:1.6e-04 Gx:3.8e-05 Gy:1.0e-04  walls Txy0:2.3e-05 Gx0:7.9e-05 Txy1:3.2e-04 Gx1:2.1e-05
+   cal             u 4.15e-03 T 4.23e-04 rho 5.25e-04 | bulk flux rel. err Txx:7.7e-03 Txy:7.2e-03 Gx:6.1e-04 Gy:1.3e-03 | wall rel. err Txy0:7.4e-02 Gx0:4.2e-02 Txy1:1.8e-02 Gx1:2.0e-03
+   NSF             u 3.05e-03 T 1.76e-03 rho 1.26e-03 | bulk flux rel. err Txx:1.1e-01 Txy:1.2e-01 Gx:2.8e-02 Gy:5.0e-02 | wall rel. err Txy0:8.7e-03 Gx0:3.5e-03 Txy1:7.6e-05 Gx1:5.8e-03
+   NSF, data form  u 3.06e-03 T 1.18e-03 rho 1.00e-03 | bulk flux rel. err Txx:1.1e-01 Txy:1.2e-01 Gx:3.3e-02 Gy:6.0e-02 | wall rel. err Txy0:8.7e-03 Gx0:1.3e-02 Txy1:7.7e-05 Gx1:4.6e-03
+   y-means at the walls (model, BGK): Txy0: -1.3300e-17 -3.2960e-17 +3.8742e-17 / +2.5343e-09 Gx0: -3.9108e-02 -3.9134e-02 -3.9125e-02 / -3.9100e-02 Txy1: +1.7167e-19 +9.8482e-19 -6.5956e-19 / +1.1774e-09 Gx1: -3.9108e-02 -3.9134e-02 -3.9125e-02 / -3.9099e-02
+   max|BGK|: Txx:1.318e-02 Txy:1.267e-02 Gx:8.466e-02 Gy:4.698e-02 Txy0:1.007e-01 Gx0:2.504e-01 Txy1:1.706e-03 Gx1:3.976e-02
+case base eps 0.005: reference uncertainty u 6.8e-05 T 1.1e-04 rho 9.9e-05  fluxes Txx:4.5e-04 Txy:2.8e-04 Gx:1.9e-04 Gy:4.9e-04  walls Txy0:1.1e-04 Gx0:2.8e-04 Txy1:9.7e-04 Gx1:3.3e-05
+   cal             u 1.12e-03 T 5.76e-05 rho 5.06e-05 | bulk flux rel. err Txx:1.7e-03 Txy:1.6e-03 Gx:7.5e-05 Gy:9.7e-05 | wall rel. err Txy0:3.7e-02 Gx0:2.0e-02 Txy1:5.3e-03 Gx1:9.7e-04
+   NSF             u 7.91e-04 T 5.84e-04 rho 4.59e-04 | bulk flux rel. err Txx:5.3e-02 Txy:5.4e-02 Gx:1.6e-02 Gy:2.8e-02 | wall rel. err Txy0:5.3e-03 Gx0:4.6e-03 Txy1:2.8e-03 Gx1:3.0e-03
+   NSF, data form  u 7.92e-04 T 2.45e-04 rho 1.80e-04 | bulk flux rel. err Txx:5.3e-02 Txy:5.4e-02 Gx:1.7e-02 Gy:3.0e-02 | wall rel. err Txy0:5.3e-03 Gx0:7.3e-03 Txy1:2.8e-03 Gx1:2.6e-03
+   y-means at the walls (model, BGK): Txy0: +2.6888e-17 +3.9899e-17 +1.8793e-17 / +3.9394e-10 Gx0: -1.9958e-02 -1.9962e-02 -1.9961e-02 / -1.9957e-02 Txy1: +6.3245e-20 +2.7105e-19 -1.8974e-19 / -2.0229e-08 Gx1: -1.9958e-02 -1.9962e-02 -1.9961e-02 / -1.9957e-02
+   max|BGK|: Txx:7.559e-03 Txy:7.236e-03 Gx:4.400e-02 Gy:2.476e-02 Txy0:5.602e-02 Gx0:1.336e-01 Txy1:1.019e-03 Gx1:2.038e-02
+case U eps 0.02: reference uncertainty u 1.0e-05 T 8.6e-06 rho 8.2e-06  fluxes Txx:8.5e-05 Txy:9.6e-05 Gx:1.5e-03 Gy:3.0e-03  walls Txy0:1.4e-05 Gx0:2.0e-03 Txy1:4.2e-05 Gx1:1.5e-04
+   cal             u 9.21e-03 T 7.86e-04 rho 4.59e-04 | bulk flux rel. err Txx:2.8e-02 Txy:2.7e-02 Gx:8.4e-02 Gy:1.5e-01 | wall rel. err Txy0:1.2e-01 Gx0:2.3e+00 Txy1:4.8e-02 Gx1:2.8e-01
+   NSF             u 8.34e-03 T 3.75e-03 rho 2.68e-03 | bulk flux rel. err Txx:3.2e-02 Txy:3.4e-02 Gx:4.4e+00 Gy:5.7e+00 | wall rel. err Txy0:1.2e-01 Gx0:6.3e+00 Txy1:4.5e-02 Gx1:7.9e-01
+   NSF, data form  u 8.37e-03 T 1.25e-03 rho 2.15e-03 | bulk flux rel. err Txx:3.2e-02 Txy:3.4e-02 Gx:5.7e+00 Gy:7.4e+00 | wall rel. err Txy0:1.2e-01 Gx0:8.8e+00 Txy1:4.5e-02 Gx1:5.4e-01
+   y-means at the walls (model, BGK): Txy0: -2.4286e-17 -4.1402e-16 -5.2042e-17 / +4.5509e-11 Gx0: +2.6787e-04 +2.5897e-04 +2.9448e-04 / +2.9014e-04 Txy1: +9.0350e-19 +1.3191e-18 -1.7167e-18 / -1.7710e-11 Gx1: +2.6787e-04 +2.5897e-04 +2.9448e-04 / +2.9014e-04
+   max|BGK|: Txx:2.521e-02 Txy:2.428e-02 Gx:1.842e-03 Gy:1.403e-03 Txy0:1.643e-01 Gx0:4.612e-03 Txy1:2.803e-03 Gx1:8.965e-04
+case U eps 0.01: reference uncertainty u 2.2e-05 T 3.6e-05 rho 3.5e-05  fluxes Txx:1.7e-04 Txy:1.8e-04 Gx:1.1e-02 Gy:2.0e-02  walls Txy0:1.6e-05 Gx0:1.3e-02 Txy1:1.0e-04 Gx1:1.0e-03
+   cal             u 2.58e-03 T 2.16e-04 rho 3.89e-05 | bulk flux rel. err Txx:8.0e-03 Txy:7.2e-03 Gx:3.8e-02 Gy:4.8e-02 | wall rel. err Txy0:6.4e-02 Gx0:2.0e+00 Txy1:1.2e-02 Gx1:2.4e-01
+   NSF             u 2.32e-03 T 1.14e-03 rho 9.71e-04 | bulk flux rel. err Txx:8.8e-03 Txy:8.7e-03 Gx:4.7e+00 Gy:5.9e+00 | wall rel. err Txy0:6.4e-02 Gx0:5.8e+00 Txy1:1.1e-02 Gx1:7.2e-01
+   NSF, data form  u 2.33e-03 T 4.50e-04 rho 5.69e-04 | bulk flux rel. err Txx:8.8e-03 Txy:8.7e-03 Gx:5.4e+00 Gy:6.7e+00 | wall rel. err Txy0:6.4e-02 Gx0:7.0e+00 Txy1:1.1e-02 Gx1:5.8e-01
+   y-means at the walls (model, BGK): Txy0: -2.1395e-17 +7.5171e-17 -9.8301e-17 / +4.9940e-11 Gx0: +7.6880e-05 +7.6832e-05 +8.2255e-05 / +8.0914e-05 Txy1: -7.4991e-19 -3.3430e-19 +9.0350e-21 / -7.6682e-12 Gx1: +7.6880e-05 +7.6832e-05 +8.2255e-05 / +8.0920e-05
+   max|BGK|: Txx:1.473e-02 Txy:1.415e-02 Gx:5.435e-04 Gy:4.308e-04 Txy0:1.001e-01 Gx0:1.586e-03 Txy1:1.799e-03 Gx1:2.869e-04
+case U eps 0.005: reference uncertainty u 4.8e-05 T 1.3e-04 rho 1.3e-04  fluxes Txx:3.3e-04 Txy:3.5e-04 Gx:7.7e-02 Gy:1.5e-01  walls Txy0:2.4e-05 Gx0:8.6e-02 Txy1:2.4e-04 Gx1:7.1e-03
+   cal             u 6.62e-04 T 1.17e-04 rho 8.00e-05 | bulk flux rel. err Txx:2.2e-03 Txy:2.0e-03 Gx:5.7e-02 Gy:9.7e-02 | wall rel. err Txy0:3.2e-02 Gx0:1.8e+00 Txy1:2.8e-03 Gx1:2.2e-01
+   NSF             u 5.90e-04 T 3.79e-04 rho 3.50e-04 | bulk flux rel. err Txx:2.4e-03 Txy:2.4e-03 Gx:5.0e+00 Gy:6.5e+00 | wall rel. err Txy0:3.2e-02 Gx0:5.9e+00 Txy1:2.6e-03 Gx1:6.8e-01
+   NSF, data form  u 5.90e-04 T 7.68e-05 rho 9.11e-05 | bulk flux rel. err Txx:2.4e-03 Txy:2.4e-03 Gx:5.4e+00 Gy:7.0e+00 | wall rel. err Txy0:3.2e-02 Gx0:6.5e+00 Txy1:2.6e-03 Gx1:6.0e-01
+   y-means at the walls (model, BGK): Txy0: +2.0238e-18 -1.6451e-16 -9.8301e-18 / +3.1316e-11 Gx0: +2.0900e-05 +2.0994e-05 +2.1780e-05 / +2.1603e-05 Txy1: +3.5237e-19 -1.0842e-19 -3.3430e-19 / -6.3849e-13 Gx1: +2.0900e-05 +2.0994e-05 +2.1780e-05 / +2.1617e-05
+   max|BGK|: Txx:8.012e-03 Txy:7.682e-03 Gx:1.430e-04 Gy:1.092e-04 Txy0:5.585e-02 Gx0:4.510e-04 Txy1:1.046e-03 Gx1:8.259e-05
+case T eps 0.02: reference uncertainty u 7.9e-06 T 1.3e-05 rho 9.3e-06  fluxes Txx:8.5e-05 Txy:9.6e-05 Gx:2.2e-05 Gy:4.0e-05  walls Txy0:9.1e-04 Gx0:4.7e-06 Txy1:5.9e-04 Gx1:1.6e-05
+   cal             u 5.54e-03 T 2.50e-03 rho 2.52e-03 | bulk flux rel. err Txx:1.5e-01 Txy:1.5e-01 Gx:4.6e-03 Gy:7.4e-03 | wall rel. err Txy0:2.9e+00 Gx0:5.5e-02 Txy1:1.7e-01 Gx1:1.3e-03
+   NSF             u 3.17e-03 T 7.40e-04 rho 7.61e-04 | bulk flux rel. err Txx:6.7e-01 Txy:6.8e-01 Gx:6.0e-03 Gy:1.2e-02 | wall rel. err Txy0:1.4e+01 Gx0:7.3e-02 Txy1:1.5e-01 Gx1:9.8e-04
+   NSF, data form  u 3.17e-03 T 1.82e-03 rho 1.93e-03 | bulk flux rel. err Txx:6.7e-01 Txy:6.8e-01 Gx:2.0e-03 Gy:4.8e-03 | wall rel. err Txy0:1.4e+01 Gx0:6.6e-02 Txy1:1.5e-01 Gx1:1.1e-03
+   y-means at the walls (model, BGK): Txy0: +1.1926e-18 +2.4575e-18 -2.0383e-17 / -4.1196e-09 Gx0: -7.4711e-02 -7.4625e-02 -7.4642e-02 / -7.4625e-02 Txy1: +6.5504e-20 -6.0986e-20 +1.7618e-19 / +6.7457e-09 Gx1: -7.4711e-02 -7.4625e-02 -7.4642e-02 / -7.4624e-02
+   max|BGK|: Txx:6.588e-03 Txy:6.539e-03 Gx:1.586e-01 Gy:8.370e-02 Txy0:1.363e-03 Gx0:4.493e-01 Txy1:3.033e-04 Gx1:7.588e-02
+case T eps 0.01: reference uncertainty u 2.4e-05 T 2.6e-05 rho 1.9e-05  fluxes Txx:4.8e-04 Txy:5.3e-04 Gx:4.2e-05 Gy:8.3e-05  walls Txy0:7.8e-03 Gx0:1.7e-05 Txy1:4.0e-03 Gx1:2.6e-05
+   cal             u 1.58e-03 T 5.29e-04 rho 4.78e-04 | bulk flux rel. err Txx:6.5e-02 Txy:6.5e-02 Gx:8.8e-04 Gy:1.7e-03 | wall rel. err Txy0:2.3e+00 Gx0:2.8e-02 Txy1:1.0e-01 Gx1:2.9e-04
+   NSF             u 7.51e-04 T 1.62e-04 rho 1.17e-04 | bulk flux rel. err Txx:6.9e-01 Txy:6.9e-01 Gx:2.2e-03 Gy:3.8e-03 | wall rel. err Txy0:1.2e+01 Gx0:3.3e-02 Txy1:1.6e-01 Gx1:2.7e-04
+   NSF, data form  u 7.52e-04 T 2.89e-04 rho 2.89e-04 | bulk flux rel. err Txx:6.9e-01 Txy:6.9e-01 Gx:9.8e-04 Gy:1.7e-03 | wall rel. err Txy0:1.2e+01 Gx0:3.1e-02 Txy1:1.6e-01 Gx1:2.8e-04
+   y-means at the walls (model, BGK): Txy0: -1.2559e-18 +8.7820e-18 +7.1196e-18 / +7.1190e-09 Gx0: -3.8597e-02 -3.8587e-02 -3.8588e-02 / -3.8588e-02 Txy1: -2.2023e-20 -2.8234e-20 -2.5411e-20 / -1.6497e-08 Gx1: -3.8597e-02 -3.8587e-02 -3.8588e-02 / -3.8587e-02
+   max|BGK|: Txx:1.984e-03 Txy:1.969e-03 Gx:8.512e-02 Gy:4.648e-02 Txy0:4.685e-04 Gx0:2.544e-01 Txy1:1.026e-04 Gx1:3.934e-02
+case T eps 0.005: reference uncertainty u 7.5e-05 T 5.1e-05 rho 3.8e-05  fluxes Txx:2.8e-03 Txy:3.0e-03 Gx:7.0e-05 Gy:1.7e-04  walls Txy0:5.4e-02 Gx0:3.8e-05 Txy1:2.6e-02 Gx1:4.5e-05
+   cal             u 4.51e-04 T 1.25e-04 rho 1.04e-04 | bulk flux rel. err Txx:2.9e-02 Txy:3.1e-02 Gx:1.7e-04 Gy:3.9e-04 | wall rel. err Txy0:2.2e+00 Gx0:1.4e-02 Txy1:8.2e-02 Gx1:8.8e-05
+   NSF             u 2.04e-04 T 7.25e-05 rho 6.42e-05 | bulk flux rel. err Txx:6.9e-01 Txy:7.0e-01 Gx:6.5e-04 Gy:1.1e-03 | wall rel. err Txy0:1.1e+01 Gx0:1.5e-02 Txy1:1.6e-01 Gx1:8.9e-05
+   NSF, data form  u 2.04e-04 T 6.32e-05 rho 5.90e-05 | bulk flux rel. err Txx:6.9e-01 Txy:7.0e-01 Gx:3.2e-04 Gy:5.0e-04 | wall rel. err Txy0:1.1e+01 Gx0:1.5e-02 Txy1:1.6e-01 Gx1:1.0e-04
+   y-means at the walls (model, BGK): Txy0: -4.6304e-19 +1.4546e-18 -1.6173e-18 / +4.0764e-09 Gx0: -1.9638e-02 -1.9636e-02 -1.9636e-02 / -1.9636e-02 Txy1: -2.2588e-21 -6.4939e-21 +1.2000e-20 / -1.0161e-08 Gx1: -1.9638e-02 -1.9636e-02 -1.9636e-02 / -1.9636e-02
+   max|BGK|: Txx:5.428e-04 Txy:5.386e-04 Gx:4.425e-02 Gy:2.460e-02 Txy0:1.320e-04 Gx0:1.359e-01 Txy1:2.994e-05 Gx1:2.005e-02

@@ -1,0 +1,9 @@
+relax NK   N=  64:     3.9 s  (1586 residual evaluations, max|F| 6.9e-10)
+relax march N=  64:    30.6 s  (max |NK - march| over the state 7.6e-11)
+NSF Newton N=  64:     1.4 s
+relax NK   N= 128:    29.6 s  (4786 residual evaluations, max|F| 8.3e-10)
+NSF Newton N= 128:     2.4 s
+relax NK   N= 256:   598.2 s  (29127 residual evaluations, max|F| 9.4e-10)
+NSF Newton N= 256:    12.1 s
+errors vs BGK, Richardson N=64,128:  cal ux 4.15e-03 uy 2.22e-03 T 4.23e-04 rho 5.25e-04 | NSF ux 3.04e-03 uy 1.85e-03 T 1.77e-03 rho 1.26e-03
+errors vs BGK, Richardson N=128,256:  cal ux 4.15e-03 uy 2.22e-03 T 4.24e-04 rho 5.25e-04 | NSF ux 3.05e-03 uy 1.85e-03 T 1.76e-03 rho 1.26e-03

@@ -1,0 +1,12 @@
+case I (d=2): max error on [0.25,0.75] in u_y, T, rho
+ eps= 0.100 | nsf/local: 1.19e-02 1.62e-02 1.30e-02 | nsf/ref: 3.73e-02 4.77e-02 1.53e-02 |
+ eps= 0.050 | nsf/local: 2.16e-03 3.73e-03 2.91e-03 | nsf/ref: 1.03e-02 1.43e-02 3.39e-03 |
+ eps= 0.020 | nsf/local: 1.09e-04 1.93e-04 1.20e-04 | nsf/ref: 1.65e-03 2.24e-03 1.63e-04 |
+ eps= 0.010 | nsf/local: 7.32e-06 1.17e-05 4.44e-06 | nsf/ref: 4.14e-04 5.59e-04 1.05e-05 |
+ eps= 0.005 | nsf/local: 1.25e-05 6.82e-06 3.05e-06 | nsf/ref: 9.66e-05 1.39e-04 3.50e-06 |
+case II (d=2): max error on [0.25,0.75] in u_y, T, rho
+ eps= 0.100 | nsf/local: 1.25e-02 1.58e-02 1.26e-02 | nsf/ref: 3.17e-02 4.02e-02 9.83e-03 |
+ eps= 0.050 | nsf/local: 2.25e-03 3.77e-03 2.94e-03 | nsf/ref: 8.74e-03 1.23e-02 1.73e-03 |
+ eps= 0.020 | nsf/local: 1.10e-04 1.95e-04 1.23e-04 | nsf/ref: 1.76e-03 2.24e-03 1.81e-04 |
+ eps= 0.010 | nsf/local: 7.43e-06 1.18e-05 4.47e-06 | nsf/ref: 4.69e-04 6.29e-04 8.08e-05 |
+ eps= 0.005 | nsf/local: 1.24e-05 6.67e-06 3.00e-06 | nsf/ref: 1.11e-04 1.57e-04 2.16e-05 |

@@ -1,0 +1,5 @@
+0.1 new alg: nl 8.97e-03  old: nl 1.55e-02  coupling only: nl 2.40e-02  no T2: nl 1.10e-02  no rate: nl 7.21e-03  no cubic: nl 8.63e-03  no coupling: nl 1.11e-02
+0.05 new alg: nl 1.10e-03  old: nl 4.24e-03  coupling only: nl 3.46e-03  no T2: nl 1.70e-03  no rate: nl 1.54e-03  no cubic: nl 1.09e-03  no coupling: nl 1.64e-03
+0.025 new alg: nl 1.42e-04  old: nl 1.44e-03  coupling only: nl 1.30e-03  no T2: nl 9.31e-04  no rate: nl 5.09e-04  no cubic: nl 1.41e-04  no coupling: nl 6.87e-04
+0.0125 new alg: nl 1.76e-05  old: nl 6.97e-04  coupling only: nl 6.33e-04  no T2: nl 4.27e-04  no rate: nl 2.17e-04  no cubic: nl 1.54e-05  no coupling: nl 3.20e-04
+0.00625 new alg: nl 3.81e-06  old: nl 3.88e-04  coupling only: nl 3.58e-04  no T2: nl 2.37e-04  no rate: nl 1.22e-04  no cubic: nl 3.20e-06  no coupling: nl 1.58e-04

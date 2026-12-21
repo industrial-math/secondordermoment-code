@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the preprint and this archive."
+title: "Code and data for: A second-order consistent relaxation system for the low-Mach limit of the BGK equation, with calibrated Maxwell walls"
+type: software
+version: "1.0.0"
+date-released: "2026-12-21"
+license: MIT
+authors:
+  - family-names: Klar
+    given-names: Axel
+    orcid: "https://orcid.org/0000-0003-1679-9438"
+    affiliation: "Rheinland-Pfälzische Technische Universität Kaiserslautern-Landau"
+keywords:
+  - BGK model
+  - low-Mach limit
+  - relaxation systems
+  - Grad's 13-moment system
+  - Knudsen layer

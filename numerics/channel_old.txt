@@ -1,0 +1,10 @@
+om=0pi eps= 0.0500 | A: old 5.6e-02 1.6e-01  new 6.4e-02 2.3e-02  refine 6.7e-06 | B: old 2.4e-02 3.5e-01  new 2.4e-02 4.4e-01  refine 3.3e-06
+om=0pi eps= 0.0200 | A: old 9.2e-03 5.6e-02  new 1.0e-02 1.0e-02  refine 2.4e-05 | B: old 1.7e-03 1.6e-01  new 2.1e-03 1.6e-01  refine 3.0e-05
+om=0pi eps= 0.0100 | A: old 2.2e-03 3.0e-02  new 2.4e-03 5.3e-03  refine 5.6e-05 | B: old 1.8e-04 8.0e-02  new 3.5e-04 7.6e-02  refine 9.7e-05
+om=0pi eps= 0.0050 | A: old 5.3e-04 1.6e-02  new 5.6e-04 2.4e-03  refine 1.3e-04 | B: old 2.2e-05 3.8e-02  new 7.2e-05 3.6e-02  refine 2.4e-04
+om=0pi eps= 0.0025 | A: old 1.3e-04 8.0e-03  new 1.4e-04 1.1e-03  refine 2.7e-04 | B: old 2.8e-06 1.9e-02  new 1.6e-05 1.8e-02  refine 5.3e-04
+om=2pi eps= 0.0500 | A: old 5.7e-02 1.6e-01  new 6.3e-02 3.5e-02  refine 4.9e-06 | B: old 3.9e-02 1.2e-01  new 3.8e-02 1.5e-01  refine 2.5e-06
+om=2pi eps= 0.0200 | A: old 9.1e-03 5.5e-02  new 1.0e-02 1.2e-02  refine 1.6e-05 | B: old 6.6e-03 7.5e-02  new 6.6e-03 7.5e-02  refine 3.1e-06
+om=2pi eps= 0.0100 | A: old 2.2e-03 2.9e-02  new 2.4e-03 5.5e-03  refine 4.7e-05 | B: old 1.7e-03 4.0e-02  new 1.6e-03 3.7e-02  refine 8.0e-06
+om=2pi eps= 0.0050 | A: old 5.5e-04 1.5e-02  new 5.8e-04 2.4e-03  refine 1.2e-04 | B: old 4.1e-04 2.0e-02  new 4.0e-04 1.9e-02  refine 1.9e-05
+om=2pi eps= 0.0025 | A: old 1.4e-04 7.8e-03  new 1.4e-04 1.1e-03  refine 2.6e-04 | B: old 1.0e-04 9.8e-03  new 9.9e-05 9.2e-03  refine 4.0e-05

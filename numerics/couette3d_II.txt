@@ -1,0 +1,16 @@
+case II (d=3): u_w = (-1.0, 1.0), T_w = (0.0, 2.0): max error on [0.25,0.75] in u_y, T, rho
+   bgk d=3 eps=0.1 grid=(1.2, 0.008) newton res 4.0e-06
+   bgk d=3 eps=0.1 grid=(1.1, 0.004) newton res 1.5e-06
+ eps= 0.100 (kin 6e-06) | alg/full: 1.63e-02 2.48e-02 1.76e-02 | alg/lin: 5.31e-02 5.77e-02 7.43e-03 | alg/unc: 4.36e-02 7.33e-02 2.00e-02 | old: 1.31e-02 4.28e-02 3.46e-02 | old/nl: 1.13e-01 1.07e-01 1.93e-02 | nsf: 1.25e-02 1.64e-02 1.07e-02 |
+   bgk d=3 eps=0.05 grid=(1.2, 0.008) newton res 1.6e-06
+   bgk d=3 eps=0.05 grid=(1.1, 0.004) newton res 7.6e-07
+ eps= 0.050 (kin 1e-05) | alg/full: 3.64e-03 5.67e-03 4.25e-03 | alg/lin: 2.51e-02 4.32e-02 1.22e-02 | alg/unc: 1.86e-02 5.63e-02 2.32e-02 | old: 1.39e-02 3.15e-02 2.40e-02 | old/nl: 6.39e-02 5.77e-02 1.42e-02 | nsf: 2.27e-03 3.80e-03 2.44e-03 |
+   bgk d=3 eps=0.02 grid=(1.2, 0.008) newton res 3.2e-07
+   bgk d=3 eps=0.02 grid=(1.1, 0.004) newton res 1.7e-07
+ eps= 0.020 (kin 3e-05) | alg/full: 7.76e-04 4.46e-04 4.09e-04 | alg/lin: 9.79e-03 2.27e-02 8.12e-03 | alg/unc: 6.60e-03 2.81e-02 1.32e-02 | old: 8.04e-03 1.57e-02 1.16e-02 | old/nl: 2.80e-02 2.53e-02 7.50e-03 | nsf: 1.13e-04 1.98e-04 1.01e-04 |
+   bgk d=3 eps=0.01 grid=(1.2, 0.008) newton res 1.6e-07
+   bgk d=3 eps=0.01 grid=(1.1, 0.004) newton res 4.4e-08
+ eps= 0.010 (kin 5e-05) | alg/full: 2.02e-04 9.24e-05 1.02e-04 | alg/lin: 4.93e-03 1.22e-02 4.54e-03 | alg/unc: 3.22e-03 1.49e-02 7.18e-03 | old: 4.50e-03 8.35e-03 6.09e-03 | old/nl: 1.45e-02 1.31e-02 4.13e-03 | nsf: 7.87e-06 1.24e-05 3.75e-06 |
+   bgk d=3 eps=0.005 grid=(1.2, 0.008) newton res 7.3e-08
+   bgk d=3 eps=0.005 grid=(1.1, 0.004) newton res 2.1e-08
+ eps= 0.005 (kin 1e-04) | alg/full: 4.12e-05 1.75e-05 2.41e-05 | alg/lin: 2.47e-03 6.28e-03 2.38e-03 | alg/unc: 1.59e-03 7.66e-03 3.73e-03 | old: 2.39e-03 4.30e-03 3.11e-03 | old/nl: 7.39e-03 6.71e-03 2.17e-03 | nsf: 1.23e-05 7.63e-06 3.25e-06 |

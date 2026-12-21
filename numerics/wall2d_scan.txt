@@ -1,0 +1,25 @@
+base eps 0.01 (reference kin; uncertainty ux 2.1e-05 T 3.0e-05 rho 2.1e-05)
+   cal       ux 4.15e-03 uy 2.22e-03 T 4.23e-04 rho 5.25e-04
+   NSF       ux 3.05e-03 uy 1.85e-03 T 1.76e-03 rho 1.26e-03
+   NSF-data  ux 3.06e-03 uy 1.85e-03 T 1.18e-03 rho 1.00e-03
+   ratio NSF/cal: T 4.16 rho 2.39 | NSF-data/cal: T 2.78 rho 1.91
+flip eps 0.01 (reference kin; uncertainty ux 3.3e-05 T 6.1e-05 rho 5.4e-05)
+   cal       ux 9.75e-04 uy 3.77e-04 T 7.77e-04 rho 5.03e-04
+   NSF       ux 1.59e-03 uy 6.48e-04 T 1.47e-03 rho 9.96e-04
+   NSF-data  ux 1.59e-03 uy 6.48e-04 T 7.16e-04 rho 4.56e-04
+   ratio NSF/cal: T 1.89 rho 1.98 | NSF-data/cal: T 0.92 rho 0.91
+k2 eps 0.01 (reference kin; uncertainty ux 3.6e-05 T 1.4e-05 rho 9.8e-06)
+   cal       ux 5.18e-03 uy 3.29e-03 T 5.78e-04 rho 6.52e-04
+   NSF       ux 3.91e-03 uy 2.54e-03 T 1.84e-03 rho 8.66e-04
+   NSF-data  ux 3.91e-03 uy 2.54e-03 T 1.51e-03 rho 1.09e-03
+   ratio NSF/cal: T 3.18 rho 1.33 | NSF-data/cal: T 2.61 rho 1.67
+base eps 0.005 (reference kin; uncertainty ux 6.8e-05 T 1.1e-04 rho 9.9e-05)
+   cal       ux 1.12e-03 uy 5.55e-04 T 5.76e-05 rho 5.06e-05
+   NSF       ux 7.91e-04 uy 4.46e-04 T 5.84e-04 rho 4.59e-04
+   NSF-data  ux 7.92e-04 uy 4.46e-04 T 2.45e-04 rho 1.80e-04
+   ratio NSF/cal: T 10.13 rho 9.08 | NSF-data/cal: T 4.25 rho 3.56
+flip eps 0.005 (reference kin; uncertainty ux 9.2e-05 T 1.8e-04 rho 1.7e-04)
+   cal       ux 2.01e-04 uy 8.04e-05 T 2.53e-04 rho 1.89e-04
+   NSF       ux 3.88e-04 uy 1.60e-04 T 4.51e-04 rho 3.35e-04
+   NSF-data  ux 3.88e-04 uy 1.60e-04 T 1.71e-04 rho 8.52e-05
+   ratio NSF/cal: T 1.78 rho 1.77 | NSF-data/cal: T 0.68 rho 0.45

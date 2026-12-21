@@ -1,0 +1,5 @@
+0.1 nsf: tot 1.86e-01 nl 4.01e-03  new alg: tot 1.80e-01 nl 8.97e-03  old: tot 1.85e-01 nl 1.55e-02
+0.05 nsf: tot 6.03e-02 nl 7.73e-04  new alg: tot 7.99e-02 nl 1.10e-03  old: tot 6.65e-02 nl 4.24e-03
+0.025 nsf: tot 1.69e-02 nl 1.29e-04  new alg: tot 2.28e-02 nl 1.42e-04  old: tot 2.24e-02 nl 1.44e-03
+0.0125 nsf: tot 4.86e-03 nl 1.40e-05  new alg: tot 5.88e-03 nl 1.76e-05  old: tot 5.60e-03 nl 6.97e-04
+0.00625 nsf: tot 1.19e-03 nl 2.93e-06  new alg: tot 1.47e-03 nl 3.81e-06  old: tot 1.54e-03 nl 3.88e-04

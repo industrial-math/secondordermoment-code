@@ -1,0 +1,4 @@
+0.05 new: tot 2.18e-01 nl 2.45e-02  old: tot 2.07e-01 nl 3.04e-02  no coupling: tot 1.91e-01 nl 1.87e-02  no T-rate: tot 2.26e-01 nl 2.39e-02  no rho-rate: tot 2.21e-01 nl 1.81e-02 (8s)
+0.025 new: tot 5.96e-02 nl 4.43e-03  old: tot 6.45e-02 nl 9.81e-03  no coupling: tot 5.68e-02 nl 2.12e-03  no T-rate: tot 6.43e-02 nl 7.45e-03  no rho-rate: tot 6.21e-02 nl 5.94e-03 (19s)
+0.0125 new: tot 1.52e-02 nl 1.17e-03  old: tot 1.78e-02 nl 4.37e-03  no coupling: tot 1.38e-02 nl 8.15e-04  no T-rate: tot 1.78e-02 nl 3.12e-03  no rho-rate: tot 1.65e-02 nl 1.82e-03 (93s)
+0.00625 new: tot 3.82e-03 nl 3.08e-04  old: tot 5.67e-03 nl 2.27e-03  no coupling: tot 3.51e-03 nl 2.23e-04  no T-rate: tot 5.23e-03 nl 1.54e-03  no rho-rate: tot 4.53e-03 nl 8.39e-04 (362s)

@@ -1,0 +1,6 @@
+case I eps 0.02: BGK Th_xy -3.782791e-02 Gam_x -1.484008e-01 (grid change 4.2e-07, 1.7e-06; spread over x 3.1e-06, 6.2e-06) | cal -3.782725e-02 -1.484665e-01 | rel. error 1.73e-05, 4.43e-04
+case I eps 0.01: BGK Th_xy -1.944156e-02 Gam_x -7.699008e-02 (grid change 2.6e-07, 1.2e-06; spread over x 3.3e-06, 6.6e-06) | cal -1.944148e-02 -7.699950e-02 | rel. error 4.23e-06, 1.22e-04 | order 2.0, 1.9
+case I eps 0.005: BGK Th_xy -9.858386e-03 Gam_x -3.923302e-02 (grid change 1.4e-07, 7.3e-07; spread over x 3.3e-06, 6.6e-06) | cal -9.858362e-03 -3.923418e-02 | rel. error 2.49e-06, 2.97e-05 | order 0.8, 2.0
+case II eps 0.02: BGK Th_xy -3.856357e-02 Gam_x -1.512595e-01 (grid change 4.2e-07, 1.7e-06; spread over x 3.0e-06, 6.0e-06) | cal -3.858428e-02 -1.513919e-01 | rel. error 5.37e-04, 8.76e-04
+case II eps 0.01: BGK Th_xy -1.963324e-02 Gam_x -7.774537e-02 (grid change 2.6e-07, 1.2e-06; spread over x 3.3e-06, 6.5e-06) | cal -1.963593e-02 -7.776318e-02 | rel. error 1.37e-04, 2.29e-04 | order 2.0, 1.9
+case II eps 0.005: BGK Th_xy -9.907328e-03 Gam_x -3.942729e-02 (grid change 1.4e-07, 7.1e-07; spread over x 3.3e-06, 6.5e-06) | cal -9.907656e-03 -3.942951e-02 | rel. error 3.31e-05, 5.63e-05 | order 2.0, 2.0

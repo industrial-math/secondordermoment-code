@@ -1,0 +1,4 @@
+relax 64 20s
+relax 128 125s
+bgk level 0 n 167 647s
+bgk level 1 n 333 1749s
