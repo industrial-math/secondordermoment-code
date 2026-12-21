@@ -1,0 +1,23 @@
+# AI declarations for this repository: generation (G0-G3), human review (H0-H3)
+# and AI review (A0-A3).
+# Scheme: https://www.industrial-mathematics.org/aisignoff/levels/
+# The LAST annotation that matches a file wins. With [history], the commits that wrote
+# a line win over it unless the matching annotation sets precedence = "override".
+version = 4
+
+# exclude = ["docs/build/**"]   # files that need no declaration (the review folder,
+# reviews/, needs none by itself)
+
+# Independent AI reviews and findings are recorded in review-folder files, not messages.
+# Use aisignoff attest with --findings for the reviewer's highest severity.
+# The reviewer only reviews; the finding is recorded, blocks nothing, and reports show it as
+# the findings level of the lines the review covered (F0-F3, F- for no independent review).
+
+# Default for everything
+[[annotations]]
+path = "**"
+AI-Generation = "G3"
+Human-Review = "H0"
+AI-Review = "A0"
+Assisted-by = ["Claude Opus 5.5 (Anthropic) [effort=low]", "Claude Fable 5.2 (Anthropic)"]
+Reviewed-by = ["Axel Klar"]
